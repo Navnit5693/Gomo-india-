@@ -1,2 +1,2 @@
-# Gomo-india-
-GOMO INDIA Live Social App
+# Gamo-india-
+GAMO INDIA Live Social App
